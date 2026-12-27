@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>回声湖 · 夺回胸牌 | BGY 2001</title>
+<link rel="stylesheet" href="game.css"><link rel="preload" href="brush.woff2" as="font" type="font/woff2" crossorigin>
+</head><body>
+<main id="stage" aria-label="回声湖，三对三回合战">
+<div id="art"></div>
+<div id="top">
+<div class="tile" id="place" aria-label="回声湖"></div>
+<div class="tile" id="mission" aria-label="夺回胸牌"></div>
+<div class="panel" id="round">第 3 回合</div><div id="row" class="panel"></div>
+<button class="tile" id="mode" aria-label="半自动，切换自动模式"></button>
+<button class="panel" id="speed" aria-label="切换速度">×1</button>
+<button class="tile" id="pause" aria-label="暂停与设置"></button>
+</div>
+<div id="actorsUI"></div>
+<div id="bottom">
+<div id="status" class="panel"><i class="tile"></i><div id="hp"><b></b><span>860 / 960</span></div><div id="orbs"></div></div>
+<button data-act="punch" id="normal" class="panel">普攻 <small>回气 +2</small></button>
+<button data-act="shield" class="tile cmd" aria-label="防御"></button>
+<button data-act="chase" class="tile cmd" aria-label="追击"></button>
+<button data-act="skill" class="tile cmd" aria-label="技能"></button>
+<button data-act="ult" class="tile cmd" aria-label="必杀"></button>
+</div>
+<div id="pop" class="panel" hidden><strong>选择技能</strong><button class="btn close" aria-label="取消技能选择">×</button>
+<button class="option" data-act="kick"><span>旋风飞踢</span><em>2 气</em><small>重击单体 · 368 伤害</small></button>
+<button class="option" data-act="palm"><span>聚气掌</span><em>1 气</em><small>掌击 236 · 邻敌受波及</small></button></div>
+<div id="callout" hidden></div><div id="hits"></div>
+<div id="notice" role="status" hidden></div>
+<div id="curtain" hidden><div id="card" class="panel"></div></div>
+<div id="loader"><span class="panel" id="loading">前往回声湖…</span></div>
+</main>
+<script src="pixi.min.js"></script><script src="atlas.js"></script><script src="audio.js"></script><script src="rules.js"></script><script src="draw.js"></script><script src="game.js"></script></body></html>

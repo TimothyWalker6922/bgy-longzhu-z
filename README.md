@@ -7,7 +7,7 @@
 - [序章与战斗数值](docs/design/03-prologue.md)逐项对应可运行代码。
 - [工程、表现与验收](docs/design/04-production.md)列出分工、测试和待决问题。
 - [回声湖 3 对 3 半自动回合制](docs/design/05-combat-art.md)是当前战斗设计基准，包含三张定稿、试玩规则与待验证的互动连招。
-- [独立战斗试玩](https://bgy-lake-tactics.team-4445.chatgpt.site)需要原账号权限。下方本地启动步骤适用于单机序章。
+- [独立战斗试玩](https://bgy-lake-tactics.team-4445.chatgpt.site)需要原账号权限。[PixiJS 3 对 3 源码、美术、音效和运行步骤](pixi-echo-lake/README.md)已独立归档。下方本地启动步骤适用于单机序章。
 - [原画对照表](art/README.md)连接七张原图与浏览器加载的资源。
 
 ## 在本机试玩
