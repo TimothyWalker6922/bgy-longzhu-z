@@ -6,6 +6,7 @@
 - [世界、角色与联机](docs/design/02-world.md)说明独立时间线如何容纳共同战斗。
 - [序章与战斗数值](docs/design/03-prologue.md)逐项对应可运行代码。
 - [工程、表现与验收](docs/design/04-production.md)列出分工、测试和待决问题。
+- [新版美术、群战与操作模式](docs/design/05-combat-art.md)包含八张概念图和待验证的战斗设计。
 - [原画对照表](art/README.md)连接七张原图与浏览器加载的资源。
 
 ## 在本机试玩
