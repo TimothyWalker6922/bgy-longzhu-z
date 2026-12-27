@@ -6,7 +6,8 @@
 - [世界、角色与联机](docs/design/02-world.md)说明独立时间线如何容纳共同战斗。
 - [序章与战斗数值](docs/design/03-prologue.md)逐项对应可运行代码。
 - [工程、表现与验收](docs/design/04-production.md)列出分工、测试和待决问题。
-- [新版美术、群战与操作模式](docs/design/05-combat-art.md)包含八张概念图和待验证的战斗设计。
+- [回声湖 3 对 3 半自动回合制](docs/design/05-combat-art.md)是当前战斗设计基准，包含三张定稿、试玩规则与待验证的互动连招。
+- [独立战斗试玩](https://bgy-lake-tactics.team-4445.chatgpt.site)需要原账号权限。下方本地启动步骤适用于单机序章。
 - [原画对照表](art/README.md)连接七张原图与浏览器加载的资源。
 
 ## 在本机试玩
@@ -17,4 +18,4 @@
 
 ## 版本范围
 
-本次导出来自 bgy-first-echo 的 0b6b6cc。h5/dist 内是直接可读的 HTML、CSS、JavaScript 和网页图片，无需编译。保留原始相对路径。未复制托管平台项目绑定、Git 元数据和临时调试页。原型只覆盖序章，设计稿包含更长的冒险规划。
+单机序章导出来自 bgy-first-echo 的 0b6b6cc。h5/dist 内是直接可读的 HTML、CSS、JavaScript 和网页图片，无需编译。保留原始相对路径。未复制托管平台项目绑定、Git 元数据和临时调试页。原型只覆盖序章，设计稿包含更长的冒险规划。

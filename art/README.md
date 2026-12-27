@@ -11,3 +11,7 @@
 |终结冲击|[exec-b2c72cbc-dc6b-48e2-ab5f-7211f68d15bc.png](originals/exec-b2c72cbc-dc6b-48e2-ab5f-7211f68d15bc.png) 1024×1536|[shock.webp](../h5/dist/duel/shock.webp) 1024×1536|
 |主角特写|[exec-be71ddf2-43f1-4b12-9a93-19a65a9c6ceb.png](originals/exec-be71ddf2-43f1-4b12-9a93-19a65a9c6ceb.png) 1774×887|[portrait2.webp](../h5/dist/duel/portrait2.webp) 1774×887|
 |草原|[exec-cf4f063f-927b-47b9-b673-59d25129fead.png](originals/exec-cf4f063f-927b-47b9-b673-59d25129fead.png) 1254×1254|[meadow.webp](../h5/dist/meadow.webp) 1254×1254|
+
+## 现行视觉基准
+
+[回声湖三张战斗稿](../docs/design/05-combat-art.md)存放在 concepts/v3，按用户上传的原始 PNG 生成 960 像素宽的 WebP 预览。battle、kick、ultimate 分别对应回合主界面、旋风飞踢与星月破空炮。原有 concepts/v2 保留地图、对话、角色及能量特写参考。
