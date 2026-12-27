@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1c2b">
+<title>BGY 2001 · 初醒拿美星</title>
+<link rel="preload" href="./island.webp" as="image">
+<link rel="stylesheet" href="./game.css">
+<link rel="stylesheet" href="./duel/arena.css">
+</head>
+<body>
+<main id="game">
+  <header>
+    <div class="brand"><svg viewBox="0 0 42 34" width="42" height="34" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ffbb36" d="M16 1h10v3h6v4h4v5h3v9H3v-9h3V8h4V4h6z"/><path fill="#fff1a4" d="M10 8h5V5h10V3h-9v1h-6zM2 15h16v2H2zm27-4h13v2H29z"/><path fill="#12273b" d="M0 21h5v-3h5v-3h5v-4h4v4h4v4h4v-3h4v3h5v3h6v12H0z"/><path fill="#74ebdf" d="M3 23h5v-3h5v-3h4v-4h2v6h-4v4h-4v2H3zm20 1h6v-4h2v4h7v2H23zM5 29h12v2H5zm15 0h15v2H20z"/></svg><span>BGY <em>2001</em></span></div>
+    <div class="clock"><i id="sun"></i>第 1 天 <b id="time">08:00</b></div>
+    <nav>
+      <button id="sound" title="开启音效" aria-label="开启音效"></button>
+      <button id="journal" aria-label="冒险手记" title="冒险手记"></button>
+    </nav>
+  </header>
+  <section id="scene" aria-label="冒险场景">
+    <div id="world"></div>
+    <div id="place"></div>
+    <div id="stage"></div>
+    <div id="effects"></div>
+    <div id="toast" role="status"></div>
+  </section>
+  <section id="side">
+    <div class="hud">
+      <div id="face"></div>
+      <div class="status">
+        <div class="statname"><b>体力</b><strong id="hp">30 / 30</strong></div>
+        <div class="track"><span id="hbar"></span></div>
+        <div class="statname qi"><b>气</b><div id="qbar"></div><strong id="qtxt">未觉醒</strong></div>
+      </div>
+      <div class="power"><span>战斗力</span><b id="power">5</b></div>
+    </div>
+    <div class="story">
+      <div id="steps" aria-label="序章进度"></div>
+      <div id="narrative" aria-live="polite"></div>
+      <div id="actions"></div>
+    </div>
+  </section>
+</main>
+<dialog id="book"><div class="bookbar"><b>冒险手记</b><button id="close" aria-label="关闭"></button></div>
+<div id="pages"></div>
+<div class="bookbtn"><button id="restart">重玩序章</button><button id="resume">继续冒险</button></div>
+</dialog>
+<section id="arena" hidden aria-label="赤甲岩蟹对决">
+ <canvas id="film" aria-label="初战场景"></canvas>
+ <div class="duel-head">
+   <div class="strip">
+    <div class="strip-brand">BGY <i>2001</i></div>
+    <span id="roundClock"></span>
+    <button id="mix" title="战斗音效"></button>
+    <button id="break" title="暂停" aria-label="暂停"></button>
+   </div>
+   <div id="versus">
+    <div class="fighter player">
+     <div class="label"><b>星月山校友</b><span id="myLife"></span></div>
+     <div class="life"><i></i><div></div></div>
+     <div class="more"><span id="myBP"></span><span id="charges"></span></div>
+    </div>
+    <div class="vs">VS</div>
+    <div class="fighter monster">
+     <div class="label"><b>赤甲岩蟹</b><span id="foeLife"></span></div>
+     <div class="life"><i></i><div></div></div>
+     <div class="more"><span id="foeBP"></span></div>
+    </div>
+   </div>
+ </div>
+ <div id="bracket"><div id="duel-caption" aria-live="polite"></div><div id="fight-buttons"></div></div>
+ <div id="curtain" hidden><div><h2>战斗暂停</h2>
+  <button id="keep">继续战斗</button><button id="again">重试首战</button><button id="motion-toggle"></button><button id="return-map">从坠落点重玩</button></div>
+ </div>
+</section>
+<script src="./sprites.js"></script>
+<script src="./duel/fx.js"></script>
+<script src="./duel/battle.js"></script>
+<script src="./game.js"></script>
+</body></html>
